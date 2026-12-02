@@ -1,0 +1,92 @@
+{
+ "VIEWPORT 390x844 PORTRAIT": {
+  "pass": true,
+  "detail": "{'vw': 390, 'vh': 844, 'portrait': True, 'ar': 2.16, 'sw': 390, 'state': 'menu', 'errors': []}"
+ },
+ "NO PAGE OVERFLOW": {
+  "pass": true,
+  "detail": "390"
+ },
+ "TALL-PHONE BRANCH (ar>1.95)": {
+  "pass": true,
+  "detail": "2.16"
+ },
+ "BOOT ERRORS EMPTY": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "shots": {
+  "menu_mobile": "/opt/data/skyline-sprint/verify/menu_mobile.png",
+  "playing_mobile": "/opt/data/skyline-sprint/verify/playing_mobile.png",
+  "over_mobile": "/opt/data/skyline-sprint/verify/over_mobile.png"
+ },
+ "START BTN IN VIEWPORT": {
+  "pass": true,
+  "detail": "[53, 474, 284, 53]"
+ },
+ "TAP START (trusted touch)": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'audio': 'running'}"
+ },
+ "AUDIO UNLOCKED BY TOUCH": {
+  "pass": true,
+  "detail": "running"
+ },
+ "SWIPE LEFT -> LANE 0": {
+  "pass": true,
+  "detail": "{'lane': 0, 'x': -2.28}"
+ },
+ "TAP RIGHT -> LANE 1": {
+  "pass": true,
+  "detail": "{'lane': 1, 'x': -0.04}"
+ },
+ "TAP LEFT -> LANE 0": {
+  "pass": true,
+  "detail": "{'lane': 0, 'x': -2.22}"
+ },
+ "TAP RIGHT -> LANE 1 (again)": {
+  "pass": true,
+  "detail": "{'lane': 1}"
+ },
+ "RING PICKUP +1": {
+  "pass": true,
+  "detail": "0 -> 1"
+ },
+ "COLLISION -> GAME OVER + OVERLAY": {
+  "pass": true,
+  "detail": "{'state': 'over', 'vis': 'visible'}"
+ },
+ "BEST SAVED >0": {
+  "pass": true,
+  "detail": "47"
+ },
+ "GAME-OVER CARD FITS 390x844": {
+  "pass": true,
+  "detail": "{'x': 24, 'w': 342, 'bottom': 582, 'within': True}"
+ },
+ "TAP-ANYWHERE RESTART": {
+  "pass": false,
+  "detail": "{'state': 'over', 'dist': 47.1}"
+ },
+ "PAUSE BUTTON (touch)": {
+  "pass": false,
+  "detail": "{'state': 'over', 'vis': 'hidden'}"
+ },
+ "RESUME (touch)": {
+  "pass": true,
+  "detail": "playing"
+ },
+ "HUD IN BOUNDS (playing)": {
+  "pass": true,
+  "detail": "{'sw': 390, 'hudR': 390, 'speedTop': 90}"
+ },
+ "WORLD PROGRESSES (rAF)": {
+  "pass": true,
+  "detail": "0.4 -> 1.8"
+ },
+ "FINAL ERRORS EMPTY": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "fails": 2
+}

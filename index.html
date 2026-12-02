@@ -388,6 +388,9 @@
     function updateSpeed(){const mult=speed/11;ui.speedFill.style.width=Math.min(100,10+(mult-1)*42)+'%';ui.speedText.textContent=`${mult<1.35?'WARM UP':mult<1.8?'IN THE ZONE':mult<2.25?'BLAZING':'SKY LIMIT'} · ${mult.toFixed(1)}×`;}
 
     $('startBtn').addEventListener('click',startGame);$('retryBtn').addEventListener('click',startGame);$('resumeBtn').addEventListener('click',togglePause);
+    // Tap anywhere (except a button) on the start / game-over screens: quick retry loop on mobile
+    for(const id of ['startScreen','gameOverScreen'])
+      $(id).addEventListener('pointerup',e=>{ if(e.target.closest('button'))return; if(state==='menu'||(state==='over'&&performance.now()>overAt+400))startGame(); });
     $('pauseBtn').addEventListener('click',e=>{e.stopPropagation();togglePause();});
     $('pauseRestartBtn').addEventListener('click',()=>{unlockAudio();startGame();});
     addEventListener('pointerdown',unlockAudio);

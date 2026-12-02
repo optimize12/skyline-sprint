@@ -1,0 +1,71 @@
+{
+ "viewport": [
+  390,
+  844
+ ],
+ "geo": {
+  "vw": 500,
+  "vh": 701,
+  "portrait": true,
+  "sw": 500,
+  "state": "menu",
+  "errors": []
+ },
+ "menu_mobile": "/opt/data/skyline-sprint/verify/menu_mobile.png",
+ "start": {
+  "state": "playing",
+  "audio": "running"
+ },
+ "swipe_left": {
+  "fromLane": 1,
+  "lane": 0,
+  "x": -2.35
+ },
+ "tap_right": {
+  "lane": 1,
+  "x": -0.74
+ },
+ "tap_left": {
+  "lane": 1,
+  "x": -0.74
+ },
+ "tap_right2": {
+  "lane": 1
+ },
+ "ring": [
+  0,
+  0
+ ],
+ "playing_mobile": "/opt/data/skyline-sprint/verify/playing_mobile.png",
+ "over": {
+  "state": "over",
+  "vis": "visible",
+  "hidden": false
+ },
+ "card_fit": {
+  "x": 40,
+  "w": 420,
+  "bottom": 510,
+  "within": true
+ },
+ "over_mobile": "/opt/data/skyline-sprint/verify/over_mobile.png",
+ "tap_restart": {
+  "state": "over",
+  "dist": 23
+ },
+ "pause_btn": {
+  "state": "over",
+  "vis": "hidden"
+ },
+ "resume": "playing",
+ "hud": {
+  "sw": 500,
+  "hudR": 500,
+  "speedTop": 90
+ },
+ "raf": [
+  5.2,
+  17.5
+ ],
+ "errors": []
+}
