@@ -1,0 +1,39 @@
+{
+ "name": "collision-retry",
+ "LOAD menu": {
+  "pass": true,
+  "detail": ""
+ },
+ "START": {
+  "pass": true,
+  "detail": ""
+ },
+ "SETTLE LANE 1": {
+  "pass": true,
+  "detail": ""
+ },
+ "CLEAN RUNWAY": {
+  "pass": false,
+  "detail": "{'met': False}"
+ },
+ "BARRIER SPAWNED IN PLAYER LANE 1": {
+  "pass": true,
+  "detail": "{\"spawned\":[{\"l\":0,\"z\":-16},{\"l\":1,\"z\":-16},{\"l\":0,\"z\":-38},{\"l\":1,\"z\":-12}]}"
+ },
+ "COLLISION -> GAME OVER (deterministic)": {
+  "pass": true,
+  "detail": "lane=1 startDist=8.3"
+ },
+ "OVERLAY VISIBLE": {
+  "pass": true,
+  "detail": ""
+ },
+ "TAP RESTART": {
+  "pass": true,
+  "detail": "{'state': 'playing', 'lane': 1, 'x': 0, 'dist': 0.7, 'met': True}"
+ },
+ "ERRORS EMPTY": {
+  "pass": true,
+  "detail": "[]"
+ }
+}
