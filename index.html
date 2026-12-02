@@ -480,7 +480,8 @@
       get best(){return best}, get speed(){return Math.round(speed*100)/100}, get energy(){return energy},
       get lane(){return lane}, get x(){return Math.round(player.position.x*100)/100},
       get audio(){return audio?audio.state:'none'},
-      qa:{ ring:(l=lane,z=-4)=>spawnRing(l,z,.9), barrier:(l=lane,z=-12)=>spawnBarrier(l,z) }
+      qa:{ ring:(l=lane,z=-4)=>spawnRing(l,z,.9), barrier:(l=lane,z=-12)=>spawnBarrier(l,z),
+           hazards:(zmax=-40)=>entities.filter(e=>e.type==='barrier'&&e.g.position.z>zmax).map(e=>({l:e.lane,z:+e.g.position.z.toFixed(1)})) }
     };
     reset();animate();
   </script>
